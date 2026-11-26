@@ -128,13 +128,17 @@ An approach when scaling 16:9 SD video is to maintain the (about) 131:72 display
 
 "PAL" SD media starts as 576 lines of anamorphic pixels.
 
-$$ 576 \times \dfrac{16}{9} = 1024 $$
+$$
+576 \times \dfrac{16}{9} = 1024
+$$
 
 Therefore square pixel 16:9 "PAL" SD media 1024x576
 
 Scaling 16:9 SD media to square pixels you would scale 720x576 pixels to a display aspect ratio of 131:72.
 
-$$ 720 \times \dfrac{131}{72} = 1048 $$
+$$
+720 \times \dfrac{131}{72} = 1048
+$$
 
 Therefore you first scale 720 to 1048 and preserve the 576 lines.
 
