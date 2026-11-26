@@ -1,3 +1,7 @@
+---
+mathjax: true
+---
+
 # Audio levels
 
 ## Glossary

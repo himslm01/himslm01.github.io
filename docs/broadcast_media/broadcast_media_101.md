@@ -1,3 +1,7 @@
+---
+mathjax: true
+---
+
 # Broadcast Media 101
 
 This section is intended as a practical guide to video and audio with a specific focus on aspects pertinent to broadcast situations.

@@ -1,3 +1,7 @@
+---
+mathjax: true
+---
+
 # Broadcast TV - SD Aspect Ratios
 
 All Standard Definition digital video broadcast video formats use anamorphic pixels. Be they 4:3 or 16:9 formats, be they 'PAL' or 'NTSC' formats, the pixels making up the image are anamorphic.
