@@ -3,7 +3,8 @@
 Last tested June 2024 with Desktop Video version 12.9
 
 * Install the RPMs from the Desktop Video 12.9 zip file downloaded from the Blackmagic site:
-<https://www.blackmagicdesign.com/support/download/6e65a87d97bd49e1915c57f8df255f5c/Linux>
+  * [12.9 https://www.blackmagicdesign.com/support/download/6e65a87d97bd49e1915c57f8df255f5c/Linux](https://www.blackmagicdesign.com/support/download/6e65a87d97bd49e1915c57f8df255f5c/Linux)
+  * [15.0 https://www.blackmagicdesign.com/support/download/ff2811f31ad94189be35fdb21789a33b/Linux](https://www.blackmagicdesign.com/support/download/ff2811f31ad94189be35fdb21789a33b/Linux)
 
 * Download the zip file containing a patch file attached to this post:
 <https://forum.blackmagicdesign.com/viewtopic.php?f=12&t=199022&p=1047235#p1034293>
