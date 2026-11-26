@@ -1,15 +1,3 @@
-<!-- himslm01 custom-head.html-->
-<script type="text/x-mathjax-config">
-  MathJax.Hub.Config({
-    tex2jax: {
-      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-      inlineMath: [['$','$']]
-    }
-  });
-</script>
-<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
-<!-- end himslm01 custom-head.html-->
-
 # Broadcast Media 101
 
 This section is intended as a practical guide to video and audio with a specific focus on aspects pertinent to broadcast situations.
@@ -52,7 +40,7 @@ In this document I will use some shorthand notation of common terms.
 
 It is important to remember that television and film are fundamentally different in the method that they capture pictures.
 
-In analogue moving film capture, a very fast moving shutter opens to expose a whole frame of film for a period of time (often for around a $ 1 \over 50 $ th of a second). The frame of film captures everything in the camera's view, then the shutter closes and the next frame film is dragged into position. Repeat 24 times a second and you have a blockbuster film on your hands.
+In analogue moving film capture, a very fast moving shutter opens to expose a whole frame of film for a period of time (often for around a $$ 1 \over 50 $$ th of a second). The frame of film captures everything in the camera's view, then the shutter closes and the next frame film is dragged into position. Repeat 24 times a second and you have a blockbuster film on your hands.
 
 Analogue television is very different.
 
@@ -62,11 +50,11 @@ A spot detecting brightness and colour travels very quickly from left-to-right a
 
 ![analogue camera to tv](assets/analogue_camera_tv.png)
 
-In PAL and SECAM analogue TV, the tiny spot travels at a speed which would allow it to scans from left-to-right 625 times per $ 1 \over 25 $ th of a second. Because of how analogue electronics works, there are significant amounts of time that the scanning spot is travelling back from the right-to-left to prepare for a new line to be scanned, and for the spot to travel back from the bottom-to-top to prepare for the next picture to be started.
+In PAL and SECAM analogue TV, the tiny spot travels at a speed which would allow it to scans from left-to-right 625 times per $$ 1 \over 25 $$ th of a second. Because of how analogue electronics works, there are significant amounts of time that the scanning spot is travelling back from the right-to-left to prepare for a new line to be scanned, and for the spot to travel back from the bottom-to-top to prepare for the next picture to be started.
 
-These times equate to 18.75% of each line plus 8% of each frame where the scanning spot is travelling back to a start position. That means that the time taken for nearly $ 1 \over 5 $ th of each line and 50 lines cannot be used to capture picture information.
+These times equate to 18.75% of each line plus 8% of each frame where the scanning spot is travelling back to a start position. That means that the time taken for nearly $$ 1 \over 5 $$ th of each line and 50 lines cannot be used to capture picture information.
 
-In NTSC analogue TV the timings are similar - with nearly $ 1 \over 5 $ th of each line and 40 lines cannot be used to capture picture information.
+In NTSC analogue TV the timings are similar - with nearly $$ 1 \over 5 $$ th of each line and 40 lines cannot be used to capture picture information.
 
 ## Flashing displays
 
@@ -74,10 +62,10 @@ In usual analogue movie film capture, one complete frame is captured 24 times a 
 
 For most humans, when the flash rate is below about 35 flashes per second they will notice a significant flicker. So instead of shining light through each frame once, light is shone through the same frame twice before the film is moved onto the next frame, doubling the flashing rate up to 48 times per second, which is nicely above the rate most humans will notice a significant flicker.
 
-For analogue television the same problem exists. Televisions must not flicker 25 times per second, they need to flicker at twice that rate. This was achieved by scanning and displaying every other line in each pass. The analogue camera scans, and the analogue TV displays, lines 1, 3, 5, 7, ... in one $ 1 \over 50 $ th of a second, then scans and displays lines 2, 4, 6, 8, ... in the next $ 1 \over 50 $ th of a second. Human brains cope with that trick, the resolution reduction are made-up in the brain, and the flicker is not usually noticeable.
+For analogue television the same problem exists. Televisions must not flicker 25 times per second, they need to flicker at twice that rate. This was achieved by scanning and displaying every other line in each pass. The analogue camera scans, and the analogue TV displays, lines 1, 3, 5, 7, ... in one $$ 1 \over 50 $$ th of a second, then scans and displays lines 2, 4, 6, 8, ... in the next $$ 1 \over 50 $$ th of a second. Human brains cope with that trick, the resolution reduction are made-up in the brain, and the flicker is not usually noticeable.
 
 
 (this next section does not live here!)
 ## Specifications of analogue PAL
 
-To get into a little bit of maths - each line of analogue PAL (and SECAM) is 64 microseconds ( $ 1 \div 25 \div 625 = 0.000064 $ ) of which 52 microseconds can be used for picture information, the rest is used for "flyback" to get the scanning point back to the start. In analogue video that "flyback" time is used to send timing pulses which ensure TVs are scanning in sync with the camera.
+To get into a little bit of maths - each line of analogue PAL (and SECAM) is 64 microseconds ( $$ 1 \div 25 \div 625 = 0.000064 $$ ) of which 52 microseconds can be used for picture information, the rest is used for "flyback" to get the scanning point back to the start. In analogue video that "flyback" time is used to send timing pulses which ensure TVs are scanning in sync with the camera.

@@ -1,15 +1,3 @@
-<!-- himslm01 custom-head.html-->
-<script type="text/x-mathjax-config">
-  MathJax.Hub.Config({
-    tex2jax: {
-      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-      inlineMath: [['$','$']]
-    }
-  });
-</script>
-<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
-<!-- end himslm01 custom-head.html-->
-
 # Audio levels
 
 ## Glossary
@@ -27,19 +15,19 @@
 
 ## Audio level reduction
 
-* -6dB = $ 1 \over 2 $ original level
-* -12dB = $ 1 \over 4 $ original level
-* -18dB = $ 1 \over 8 $ original level
-* -24dB = $ 1 \over 16 $ original level
-* -30dB = $ 1 \over 32 $ original level
-* -36dB = $ 1 \over 64 $ original level
-* -42dB = $ 1 \over 128 $ original level
-* -48dB = $ 1 \over 256 $ original level
-* -54dB = $ 1 \over 512 $ original level
-* -60dB = $ 1 \over 1,024 $ original level
-* -66dB = $ 1 \over 2,048 $ original level
-* -72dB = $ 1 \over 4,096 $ original level
-* -78dB = $ 1 \over 8,192 $ original level
-* -84dB = $ 1 \over 16,348 $ original level
-* -90dB = $ 1 \over 32,768 $ original level
-* -96dB = $ 1 \over 65,536 $ original level
+* -6dB = $$ 1 \over 2 $$ original level
+* -12dB = $$ 1 \over 4 $$ original level
+* -18dB = $$ 1 \over 8 $$ original level
+* -24dB = $$ 1 \over 16 $$ original level
+* -30dB = $$ 1 \over 32 $$ original level
+* -36dB = $$ 1 \over 64 $$ original level
+* -42dB = $$ 1 \over 128 $$ original level
+* -48dB = $$ 1 \over 256 $$ original level
+* -54dB = $$ 1 \over 512 $$ original level
+* -60dB = $$ 1 \over 1,024 $$ original level
+* -66dB = $$ 1 \over 2,048 $$ original level
+* -72dB = $$ 1 \over 4,096 $$ original level
+* -78dB = $$ 1 \over 8,192 $$ original level
+* -84dB = $$ 1 \over 16,348 $$ original level
+* -90dB = $$ 1 \over 32,768 $$ original level
+* -96dB = $$ 1 \over 65,536 $$ original level
