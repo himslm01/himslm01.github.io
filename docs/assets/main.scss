@@ -12,3 +12,50 @@ $content-width: 1100px;
   vertical-align: middle;
   margin-right: 10px;
 }
+
+.site-footer {
+  background-color: #19212e;
+  color: #f59c0e;
+  border-top-color: #19212e;
+
+  a,
+  a:visited,
+  p,
+  li,
+  .footer-heading,
+  .contact-list,
+  .social-media-list {
+    color: #f59c0e;
+  }
+
+  a:hover {
+    color: #ffc25c;
+  }
+
+  .svg-icon {
+    fill: #f59c0e;
+  }
+}
+
+.footer-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.footer-logo-link {
+  flex: 0 0 64px;
+  display: inline-block;
+  line-height: 0;
+}
+
+.footer-inner .footer-col-wrapper {
+  flex: 1 1 auto;
+}
+
+@media screen and (max-width: 600px) {
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
