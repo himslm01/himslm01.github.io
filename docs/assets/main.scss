@@ -13,6 +13,46 @@ $content-width: 1100px;
   margin-right: 10px;
 }
 
+.site-header {
+  background-color: #f59c0e;
+  border-top: 5px solid #19212e;
+  border-bottom: 1px solid #19212e;
+
+  .site-title,
+  .site-title:visited {
+    color: #19212e;
+    font-weight: 300;
+    font-size: 1.85rem;
+    position: relative;
+    top: 2px;
+
+    img {
+      vertical-align: -7px;
+    }
+  }
+
+  .site-nav {
+    .page-link {
+      color: #19212e;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    .menu-icon > svg {
+      fill: #19212e;
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .site-header .site-nav {
+    background-color: #f59c0e;
+    border: 1px solid #19212e;
+  }
+}
+
 .site-footer {
   background-color: #19212e;
   color: #f59c0e;
