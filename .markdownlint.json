@@ -1,6 +1,7 @@
 {
-  "MD013": false,
+  "line-length": false,
   "no-duplicate-heading": {
     "siblings_only": true
-  }
+  },
+  "single-title": false
 }
