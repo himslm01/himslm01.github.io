@@ -1,7 +1,9 @@
 ---
-title: Diagram Test
 mermaid: true
 ---
+# Diagram Test
+
+## Mermaid
 
 ```mermaid
 flowchart TB

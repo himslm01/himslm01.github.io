@@ -2,7 +2,8 @@ theme: minima
 title: Mark Himsley
 description: A collection of notes and thoughts
 logo: https://avatars.githubusercontent.com/u/1175979
-header_pages: [''] # see https://github.com/jekyll/minima/issues/219
+titles_from_headings:
+  enabled: false
 minima: # see https://github.com/jekyll/minima
   date_format: "%Y-%m-%d" # see http://shopify.github.io/liquid/filters/date/
 defaults:
@@ -10,5 +11,10 @@ defaults:
       path: "" # an empty string here means all files in the project
     values:
       layout: "default"
+      author: "Mark Himsley"
+  # - scope:
+  #     path: "blog"
+  #   values:
+  #     layout: "post"
 plugins:
   - jekyll-optional-front-matter

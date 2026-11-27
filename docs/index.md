@@ -1,3 +1,11 @@
+---
+# layout: default
+# layout: home
+# layout: page
+# layout: post
+title: Index page
+---
+
 # Contents
 
 - [About me](about_me/)
